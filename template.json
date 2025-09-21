@@ -1,0 +1,24 @@
+{
+  "name": "nextjs-multi-org-starter",
+  "title": "Next.js 15 Multi-Organization Starter",
+  "description": "A modern, production-ready Next.js 15 starter template with comprehensive multi-organization support, Firebase authentication, and AI-powered features.",
+  "tags": [
+    "nextjs",
+    "react",
+    "typescript",
+    "firebase",
+    "authentication",
+    "multi-organization",
+    "shadcn-ui",
+    "tailwindcss",
+    "jest",
+    "playwright",
+    "biome",
+    "starter-template"
+  ],
+  "categories": [
+    "Frontend",
+    "Full Stack",
+    "Starter Template"
+  ]
+}
